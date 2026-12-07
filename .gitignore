@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+certificados/*.pem
+
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+*.key
+*.pem
+*.pfx
+*.p12
+

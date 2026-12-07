@@ -1,0 +1,3471 @@
+{
+  "escola": "Escola parceira",
+  "aviso": "Vespertino • horários conforme PDF; vigência a confirmar",
+  "aulas": [
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7A",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7B",
+      "disciplina": "Inglês",
+      "professor": "WISMAR",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7C",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8A",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8B",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8C",
+      "disciplina": "Ciências",
+      "professor": "ELCIONE",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9A",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9B",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9C",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9D",
+      "disciplina": "Ciências",
+      "professor": "ÁLVARO",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9E",
+      "disciplina": "Inglês",
+      "professor": "LILIAN SIQ",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1A",
+      "disciplina": "Matemática",
+      "professor": "GIULIANA",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1 MEC",
+      "disciplina": "M",
+      "professor": "PROF MEC",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1º SIST",
+      "disciplina": "S",
+      "professor": "PROF SIST",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "2C",
+      "disciplina": "EF",
+      "professor": "JAILCE",
+      "aula": 1
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7A",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7B",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7C",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8A",
+      "disciplina": "Ciências",
+      "professor": "SANDRA",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8B",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8C",
+      "disciplina": "E.O.M",
+      "professor": "GIULIANA",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9A",
+      "disciplina": "Eletiva",
+      "professor": "ELCIONE",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9B",
+      "disciplina": "Ciências",
+      "professor": "ÁLVARO",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9C",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9D",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9E",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1A",
+      "disciplina": "Sociologia",
+      "professor": "WISMAR",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1 MEC",
+      "disciplina": "M",
+      "professor": "PROF MEC",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1º SIST",
+      "disciplina": "S",
+      "professor": "PROF SIST",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "2C",
+      "disciplina": "Português",
+      "professor": "LILIAN SIQ",
+      "aula": 2
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7A",
+      "disciplina": "E.O.M",
+      "professor": "SANDRA",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7B",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7C",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8A",
+      "disciplina": "E.O.M",
+      "professor": "GIULIANA",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8B",
+      "disciplina": "Inglês",
+      "professor": "WISMAR",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8C",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9A",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9B",
+      "disciplina": "Inglês",
+      "professor": "LILIAN SIQ",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9C",
+      "disciplina": "Ciências",
+      "professor": "ÁLVARO",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9D",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9E",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1A",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1 MEC",
+      "disciplina": "M",
+      "professor": "PROF MEC",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1º SIST",
+      "disciplina": "S",
+      "professor": "PROF SIST",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "2C",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 3
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7A",
+      "disciplina": "Inglês",
+      "professor": "WISMAR",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7B",
+      "disciplina": "E.O.P",
+      "professor": "JAILCE",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7C",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8A",
+      "disciplina": "Ciências",
+      "professor": "SANDRA",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8B",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8C",
+      "disciplina": "Ciências",
+      "professor": "ELCIONE",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9A",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9B",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9C",
+      "disciplina": "Inglês",
+      "professor": "LILIAN SIQ",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9D",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9E",
+      "disciplina": "Eletiva",
+      "professor": "VINICIUS",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1A",
+      "disciplina": "Química",
+      "professor": "ÁLVARO",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1 MEC",
+      "disciplina": "M",
+      "professor": "PROF MEC",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1º SIST",
+      "disciplina": "S",
+      "professor": "PROF SIST",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "2C",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 4
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7A",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7B",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7C",
+      "disciplina": "Inglês",
+      "professor": "WISMAR",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8A",
+      "disciplina": "Ciências",
+      "professor": "SANDRA",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8B",
+      "disciplina": "E.O.M",
+      "professor": "GIULIANA",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8C",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9A",
+      "disciplina": "Inglês",
+      "professor": "LILIAN SIQ",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9B",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9C",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9D",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9E",
+      "disciplina": "Ciências",
+      "professor": "ÁLVARO",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1A",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1 MEC",
+      "disciplina": "M",
+      "professor": "PROF MEC",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1º SIST",
+      "disciplina": "S",
+      "professor": "PROF SIST",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "2C",
+      "disciplina": "Química",
+      "professor": "ELCIONE",
+      "aula": 5
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:45",
+      "turma": "1 MEC",
+      "disciplina": "M",
+      "professor": "PROF MEC",
+      "aula": 6
+    },
+    {
+      "dia": "Segunda-feira",
+      "inicio": "13:00",
+      "fim": "13:45",
+      "turma": "1º SIST",
+      "disciplina": "S",
+      "professor": "PROF SIST",
+      "aula": 6
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7A",
+      "disciplina": "Educação Física",
+      "professor": "MARCELO",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7B",
+      "disciplina": "Ciências",
+      "professor": "LAUDIA",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7C",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8A",
+      "disciplina": "Português",
+      "professor": "WISMAR",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8B",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8C",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9A",
+      "disciplina": "E.O.M",
+      "professor": "GIULIANA",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9B",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9C",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9D",
+      "disciplina": "Eletiva",
+      "professor": "VINICIUS",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9E",
+      "disciplina": "Ciências",
+      "professor": "ÁLVARO",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1A",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1 MEC",
+      "disciplina": "M",
+      "professor": "PROF MEC",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1º SIST",
+      "disciplina": "S",
+      "professor": "PROF SIST",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "2C",
+      "disciplina": "Filosofia",
+      "professor": "EDUARDO",
+      "aula": 1
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7A",
+      "disciplina": "Educação Física",
+      "professor": "MARCELO",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7B",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7C",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8A",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8B",
+      "disciplina": "E.O.P",
+      "professor": "JAILCE",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8C",
+      "disciplina": "Português",
+      "professor": "WISMAR",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9A",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9B",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9C",
+      "disciplina": "E.O.M",
+      "professor": "GIULIANA",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9D",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9E",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1A",
+      "disciplina": "Química",
+      "professor": "ÁLVARO",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1 MEC",
+      "disciplina": "M",
+      "professor": "PROF MEC",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1º SIST",
+      "disciplina": "S",
+      "professor": "PROF SIST",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "2C",
+      "disciplina": "Biologia",
+      "professor": "LAUDIA",
+      "aula": 2
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7A",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7B",
+      "disciplina": "Educação Física",
+      "professor": "MARCELO",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7C",
+      "disciplina": "Ciências",
+      "professor": "LAUDIA",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8A",
+      "disciplina": "E.O.P",
+      "professor": "WISMAR",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8B",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8C",
+      "disciplina": "E.O.P",
+      "professor": "JAILCE",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9A",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9B",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9C",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9D",
+      "disciplina": "Ciências",
+      "professor": "ÁLVARO",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9E",
+      "disciplina": "E.O.M",
+      "professor": "GIULIANA",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1A",
+      "disciplina": "Biologia",
+      "professor": "THATYELLY",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1 MEC",
+      "disciplina": "M",
+      "professor": "PROF MEC",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1º SIST",
+      "disciplina": "S",
+      "professor": "PROF SIST",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "2C",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 3
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7A",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7B",
+      "disciplina": "Educação Física",
+      "professor": "MARCELO",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7C",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8A",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8B",
+      "disciplina": "Inglês",
+      "professor": "WISMAR",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8C",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9A",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9B",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9C",
+      "disciplina": "Ciências",
+      "professor": "ÁLVARO",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9D",
+      "disciplina": "E.O.M",
+      "professor": "GIULIANA",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9E",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1A",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1 MEC",
+      "disciplina": "M",
+      "professor": "PROF MEC",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1º SIST",
+      "disciplina": "S",
+      "professor": "PROF SIST",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "2C",
+      "disciplina": "Geografia",
+      "professor": "THATYELLY",
+      "aula": 4
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7A",
+      "disciplina": "Ciências",
+      "professor": "LAUDIA",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7B",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7C",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8A",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8B",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8C",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9A",
+      "disciplina": "E.O.P",
+      "professor": "WISMAR",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9B",
+      "disciplina": "Ciências",
+      "professor": "ÁLVARO",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9C",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9D",
+      "disciplina": "Matemática",
+      "professor": "THATYELLY",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9E",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1A",
+      "disciplina": "Matemática",
+      "professor": "GIULIANA",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1 MEC",
+      "disciplina": "M",
+      "professor": "PROF MEC",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1º SIST",
+      "disciplina": "S",
+      "professor": "PROF SIST",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "2C",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 5
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:45",
+      "turma": "1 MEC",
+      "disciplina": "M",
+      "professor": "PROF MEC",
+      "aula": 6
+    },
+    {
+      "dia": "Terça-feira",
+      "inicio": "13:00",
+      "fim": "13:45",
+      "turma": "1º SIST",
+      "disciplina": "S",
+      "professor": "PROF SIST",
+      "aula": 6
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7A",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7B",
+      "disciplina": "Inglês",
+      "professor": "WISMAR",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7C",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8A",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8B",
+      "disciplina": "Ciências",
+      "professor": "LAUDIA",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8C",
+      "disciplina": "Eletiva",
+      "professor": "EDUARDO",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9A",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9B",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9C",
+      "disciplina": "Inglês",
+      "professor": "LILIAN SIQ",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9D",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9E",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1A",
+      "disciplina": "Física",
+      "professor": "ELIELMA",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1 MEC",
+      "disciplina": "Geografia",
+      "professor": "KESIA",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1º SIST",
+      "disciplina": "Inglês",
+      "professor": "KEILA",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "2C",
+      "disciplina": "Física",
+      "professor": "FELIPE",
+      "aula": 1
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7A",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7B",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7C",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8A",
+      "disciplina": "Inglês",
+      "professor": "WISMAR",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8B",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8C",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9A",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9B",
+      "disciplina": "Geografia",
+      "professor": "KESIA",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9C",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9D",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9E",
+      "disciplina": "Inglês",
+      "professor": "LILIAN SIQ",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1A",
+      "disciplina": "Inglês",
+      "professor": "KEILA",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1 MEC",
+      "disciplina": "Biologia",
+      "professor": "LAUDIA",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1º SIST",
+      "disciplina": "Física",
+      "professor": "ELIELMA",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "2C",
+      "disciplina": "Física",
+      "professor": "FELIPE",
+      "aula": 2
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7A",
+      "disciplina": "Ciências",
+      "professor": "LAUDIA",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7B",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7C",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8A",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8B",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8C",
+      "disciplina": "Inglês",
+      "professor": "WISMAR",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9A",
+      "disciplina": "Inglês",
+      "professor": "LILIAN SIQ",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9B",
+      "disciplina": "Geografia",
+      "professor": "KESIA",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9C",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9D",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9E",
+      "disciplina": "Matemática",
+      "professor": "ELIELMA",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1A",
+      "disciplina": "Biologia",
+      "professor": "THATYELLY",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1 MEC",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1º SIST",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "2C",
+      "disciplina": "Inglês",
+      "professor": "KEILA",
+      "aula": 3
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7A",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7B",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7C",
+      "disciplina": "E.O.M",
+      "professor": "LAUDIA",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8A",
+      "disciplina": "Português",
+      "professor": "WISMAR",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8B",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8C",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9A",
+      "disciplina": "Ciências",
+      "professor": "ELIELMA",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9B",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9C",
+      "disciplina": "E.O.P",
+      "professor": "LEYLANY",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9D",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9E",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1A",
+      "disciplina": "Geografia",
+      "professor": "KESIA",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1 MEC",
+      "disciplina": "Inglês",
+      "professor": "KEILA",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1º SIST",
+      "disciplina": "Biologia",
+      "professor": "THATYELLY",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "2C",
+      "disciplina": "Português",
+      "professor": "LILIAN SIQ",
+      "aula": 4
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7A",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7B",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7C",
+      "disciplina": "Ciências",
+      "professor": "LAUDIA",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8A",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8B",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8C",
+      "disciplina": "Português",
+      "professor": "WISMAR",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9A",
+      "disciplina": "Geografia",
+      "professor": "KESIA",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9B",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9C",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9D",
+      "disciplina": "Inglês",
+      "professor": "KEILA",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9E",
+      "disciplina": "Matemática",
+      "professor": "ELIELMA",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1A",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1 MEC",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1º SIST",
+      "disciplina": "Português",
+      "professor": "LILIAN SIQ",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "2C",
+      "disciplina": "Geografia",
+      "professor": "THATYELLY",
+      "aula": 5
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:45",
+      "turma": "1 MEC",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 6
+    },
+    {
+      "dia": "Quarta-feira",
+      "inicio": "13:00",
+      "fim": "13:45",
+      "turma": "1º SIST",
+      "disciplina": "Português",
+      "professor": "LILIAN SIQ",
+      "aula": 6
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7A",
+      "disciplina": "Ciências",
+      "professor": "LAUDIA",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7B",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7C",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8A",
+      "disciplina": "Inglês",
+      "professor": "WISMAR",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8B",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8C",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9A",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9B",
+      "disciplina": "Inglês",
+      "professor": "LILIAN SIQ",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9C",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9D",
+      "disciplina": "Geografia",
+      "professor": "JAILSON",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9E",
+      "disciplina": "Ciências",
+      "professor": "ÁLVARO",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1A",
+      "disciplina": "Filosofia",
+      "professor": "EDUARDO",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1 MEC",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1º SIST",
+      "disciplina": "Matemática",
+      "professor": "GIULIANA",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "2C",
+      "disciplina": "Matemática",
+      "professor": "ELIELMA",
+      "aula": 1
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7A",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7B",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7C",
+      "disciplina": "E.O.P",
+      "professor": "JAILCE",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8A",
+      "disciplina": "Português",
+      "professor": "WISMAR",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8B",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8C",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9A",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9B",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9C",
+      "disciplina": "Geografia",
+      "professor": "JAILSON",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9D",
+      "disciplina": "Ciências",
+      "professor": "ÁLVARO",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9E",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1A",
+      "disciplina": "Inglês",
+      "professor": "KEILA",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1 MEC",
+      "disciplina": "Biologia",
+      "professor": "LAUDIA",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1º SIST",
+      "disciplina": "Matemática",
+      "professor": "GIULIANA",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "2C",
+      "disciplina": "Português",
+      "professor": "LILIAN SIQ",
+      "aula": 2
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7A",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7B",
+      "disciplina": "Ciências",
+      "professor": "LAUDIA",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7C",
+      "disciplina": "Eletiva",
+      "professor": "WISMAR",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8A",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8B",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8C",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9A",
+      "disciplina": "Ciências",
+      "professor": "ELIELMA",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9B",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9C",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9D",
+      "disciplina": "Inglês",
+      "professor": "KEILA",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9E",
+      "disciplina": "Geografia",
+      "professor": "JAILSON",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1A",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1 MEC",
+      "disciplina": "Matemática",
+      "professor": "GIULIANA",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1º SIST",
+      "disciplina": "Química",
+      "professor": "ÁLVARO",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "2C",
+      "disciplina": "Português",
+      "professor": "LILIAN SIQ",
+      "aula": 3
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7A",
+      "disciplina": "Inglês",
+      "professor": "WISMAR",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7B",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7C",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8A",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8B",
+      "disciplina": "Ciências",
+      "professor": "LAUDIA",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8C",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9A",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9B",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9C",
+      "disciplina": "Ciências",
+      "professor": "ÁLVARO",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9D",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9E",
+      "disciplina": "Geografia",
+      "professor": "JAILSON",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1A",
+      "disciplina": "Matemática",
+      "professor": "GIULIANA",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1 MEC",
+      "disciplina": "Educação Física",
+      "professor": "NILZA",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1º SIST",
+      "disciplina": "Português",
+      "professor": "LILIAN SIQ",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "2C",
+      "disciplina": "Matemática",
+      "professor": "ELIELMA",
+      "aula": 4
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7A",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7B",
+      "disciplina": "História",
+      "professor": "EDUARDO",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7C",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8A",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8B",
+      "disciplina": "Ciências",
+      "professor": "LAUDIA",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8C",
+      "disciplina": "Português",
+      "professor": "WISMAR",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9A",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9B",
+      "disciplina": "Ciências",
+      "professor": "ÁLVARO",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9C",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9D",
+      "disciplina": "Matemática",
+      "professor": "FABRÍCIO",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9E",
+      "disciplina": "Matemática",
+      "professor": "ELIELMA",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1A",
+      "disciplina": "PE",
+      "professor": "JAILSON",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1 MEC",
+      "disciplina": "Matemática",
+      "professor": "GIULIANA",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1º SIST",
+      "disciplina": "Português",
+      "professor": "LILIAN SIQ",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "2C",
+      "disciplina": "Inglês",
+      "professor": "KEILA",
+      "aula": 5
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:45",
+      "turma": "1 MEC",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 6
+    },
+    {
+      "dia": "Quinta-feira",
+      "inicio": "13:00",
+      "fim": "13:45",
+      "turma": "1º SIST",
+      "disciplina": "Química",
+      "professor": "ÁLVARO",
+      "aula": 6
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7A",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7B",
+      "disciplina": "Eletiva",
+      "professor": "BRUNO",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "7C",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8A",
+      "disciplina": "Educação Física",
+      "professor": "SHYNOANE",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8B",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "8C",
+      "disciplina": "Português",
+      "professor": "WISMAR",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9A",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9B",
+      "disciplina": "Geografia",
+      "professor": "KESIA",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9C",
+      "disciplina": "Geografia",
+      "professor": "JAILSON",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9D",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "9E",
+      "disciplina": "E.O.P",
+      "professor": "WEULLER",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1A",
+      "disciplina": "Física",
+      "professor": "ELIELMA",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1 MEC",
+      "disciplina": "Física",
+      "professor": "ELCIONE",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "1º SIST",
+      "disciplina": "Matemática",
+      "professor": "GIULIANA",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:50",
+      "turma": "2C",
+      "disciplina": "Biologia",
+      "professor": "LAUDIA",
+      "aula": 1
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7A",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7B",
+      "disciplina": "E.O.M",
+      "professor": "SHYNOANE",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "7C",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8A",
+      "disciplina": "Eletiva",
+      "professor": "BRUNO",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8B",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "8C",
+      "disciplina": "Inglês",
+      "professor": "WISMAR",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9A",
+      "disciplina": "Geografia",
+      "professor": "KESIA",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9B",
+      "disciplina": "E.O.M",
+      "professor": "GIULIANA",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9C",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9D",
+      "disciplina": "E.O.P",
+      "professor": "WEULLER",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "9E",
+      "disciplina": "Geografia",
+      "professor": "JAILSON",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1A",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1 MEC",
+      "disciplina": "Química",
+      "professor": "ELCIONE",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "1º SIST",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:50",
+      "fim": "14:40",
+      "turma": "2C",
+      "disciplina": "Matemática",
+      "professor": "ELIELMA",
+      "aula": 2
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7A",
+      "disciplina": "E.O.P",
+      "professor": "JAILCE",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7B",
+      "disciplina": "Ciências",
+      "professor": "LAUDIA",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "7C",
+      "disciplina": "Inglês",
+      "professor": "WISMAR",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8A",
+      "disciplina": "Educação Física",
+      "professor": "SHYNOANE",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8B",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "8C",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9A",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9B",
+      "disciplina": "Eletiva",
+      "professor": "BRUNO",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9C",
+      "disciplina": "Geografia",
+      "professor": "JAILSON",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9D",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "9E",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1A",
+      "disciplina": "Geografia",
+      "professor": "KESIA",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1 MEC",
+      "disciplina": "Química",
+      "professor": "ELCIONE",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "1º SIST",
+      "disciplina": "Geografia",
+      "professor": "THATYELLY",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "14:40",
+      "fim": "15:30",
+      "turma": "2C",
+      "disciplina": "Matemática",
+      "professor": "ELIELMA",
+      "aula": 3
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7A",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7B",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "7C",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8A",
+      "disciplina": "Português",
+      "professor": "WISMAR",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8B",
+      "disciplina": "Eletiva",
+      "professor": "BRUNO",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "8C",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9A",
+      "disciplina": "Geografia",
+      "professor": "KESIA",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9B",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9C",
+      "disciplina": "Arte",
+      "professor": "VINICIUS",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9D",
+      "disciplina": "Geografia",
+      "professor": "JAILSON",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "9E",
+      "disciplina": "Matemática",
+      "professor": "ELIELMA",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1A",
+      "disciplina": "Educação Física",
+      "professor": "SHYNOANE",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1 MEC",
+      "disciplina": "Matemática",
+      "professor": "GIULIANA",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "1º SIST",
+      "disciplina": "Biologia",
+      "professor": "THATYELLY",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "15:50",
+      "fim": "16:40",
+      "turma": "2C",
+      "disciplina": "Química",
+      "professor": "ELCIONE",
+      "aula": 4
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7A",
+      "disciplina": "Eletiva",
+      "professor": "SHYNOANE",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7B",
+      "disciplina": "Geografia",
+      "professor": "ROSANA BIS",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "7C",
+      "disciplina": "Ciências",
+      "professor": "LAUDIA",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8A",
+      "disciplina": "Matemática",
+      "professor": "CIDINHA",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8B",
+      "disciplina": "História",
+      "professor": "STEFANY",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "8C",
+      "disciplina": "Ciências",
+      "professor": "ELCIONE",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9A",
+      "disciplina": "Ciências",
+      "professor": "ELIELMA",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9B",
+      "disciplina": "E.O.P",
+      "professor": "WISMAR",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9C",
+      "disciplina": "Eletiva",
+      "professor": "VINICIUS",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9D",
+      "disciplina": "Geografia",
+      "professor": "JAILSON",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "9E",
+      "disciplina": "Português",
+      "professor": "LEYLANY",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1A",
+      "disciplina": "Matemática",
+      "professor": "GIULIANA",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1 MEC",
+      "disciplina": "Português",
+      "professor": "JAILCE",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "1º SIST",
+      "disciplina": "História",
+      "professor": "BRUNO",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "16:50",
+      "fim": "17:30",
+      "turma": "2C",
+      "disciplina": "Sociologia",
+      "professor": "THATYELLY",
+      "aula": 5
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:45",
+      "turma": "1 MEC",
+      "disciplina": "Física",
+      "professor": "ELCIONE",
+      "aula": 6
+    },
+    {
+      "dia": "Sexta-feira",
+      "inicio": "13:00",
+      "fim": "13:45",
+      "turma": "1º SIST",
+      "disciplina": "Física",
+      "professor": "ELIELMA",
+      "aula": 6
+    }
+  ]
+}
